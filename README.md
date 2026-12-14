@@ -1,32 +1,22 @@
-## Olá! Eu sou o Wendel :)
+# Hi, I'm Wendel
 
+I'm a full stack engineer from Fortaleza, Brazil. On the backend I mostly use Java and Spring Boot. On the front it's React, Next.js and TypeScript.
 
-- 🔭 Hoje trabalho com Front Web | Mobile
-- 🌱 Estudando React JS e Native
-- 😄 Pronomes: Ele/Dele
+I studied Computer Science at UNIFOR and I'm finishing a master's there. Many of the older repositories here are coursework, so expect some Portuguese in the code.
 
- <div>
-  <a href="https://github.com/wendeljuliao">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=wendeljuliao&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wendeljuliao&layout=compact&langs_count=7&theme=dark"/>
- </div>
-  
- <div style="display: inline_block"><br>
-  <img align="center" alt="Wendel-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Wendel-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Wendel-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Wendel-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Wendel-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
- </div>  
-  
- ##
- 
-  <div>
-    <a href="https://www.youtube.com/channel/UCS6GpBnNyEhjWNJ7KhOJtHQ" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/wendel_juliao" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:wendel.juliao@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- 
-  ![Snake animation](https://github.com/wendeljuliao/wendeljuliao/blob/output/github-contribution-grid-snake.svg)
-    
-  </div>
-  
+### Projects to start with
+
+- [desafio-financas](https://github.com/wendeljuliao/desafio-financas): money transfer API based on the PicPay backend challenge. It has JWT login, asks an external service to authorize each transfer, and sends the email notification through Kafka.
+- [dscommerce-spring-boot](https://github.com/wendeljuliao/dscommerce-spring-boot): store API with products, categories and orders. OAuth2 with admin and client roles. Built during a DevSuperior course.
+- [Busca-em-Sistemas-P2P](https://github.com/wendeljuliao/Busca-em-Sistemas-P2P): draws a peer-to-peer network and shows how flooding and random walk search it, with and without cache. React and TypeScript, made with [@leotor4](https://github.com/leotor4).
+- [05-design-system](https://github.com/wendeljuliao/05-design-system): React component library with design tokens, Storybook docs and npm releases. Built during Rocketseat's Ignite course.
+- [jogo-da-velha](https://github.com/wendeljuliao/jogo-da-velha): tic-tac-toe against a bot that uses minimax with alpha-beta pruning.
+- [Ant-Game](https://github.com/wendeljuliao/Ant-Game): browser game where an ant follows Dijkstra's shortest path and you try to block it. University team project.
+
+### What I work with
+
+Java, Spring Boot, Kafka, PostgreSQL, Node.js, TypeScript, React, Next.js, Angular, Python, Docker, AWS
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/wendeljuliao/) · [Email](mailto:wendel.juliao@gmail.com) · [Instagram](https://instagram.com/wendel_juliao)
