@@ -11,7 +11,7 @@ I studied Computer Science at UNIFOR and I'm finishing a master's there. Many of
 - [Busca-em-Sistemas-P2P](https://github.com/wendeljuliao/Busca-em-Sistemas-P2P): draws a peer-to-peer network and shows how flooding and random walk search it, with and without cache. React and TypeScript, made with [@leotor4](https://github.com/leotor4).
 - [05-design-system](https://github.com/wendeljuliao/05-design-system): React component library with design tokens, Storybook docs and npm releases. Built during Rocketseat's Ignite course.
 - [jogo-da-velha](https://github.com/wendeljuliao/jogo-da-velha): tic-tac-toe against a bot that uses minimax with alpha-beta pruning.
-- [Ant-Game](https://github.com/wendeljuliao/Ant-Game): browser game where an ant follows Dijkstra's shortest path and you try to block it. University team project.
+- [Ant-Game](https://github.com/wendeljuliao/Ant-Game): maze game where you guide an ant to its cave while two locusts chase it along Dijkstra's shortest path. University team project.
 
 ### What I work with
 
